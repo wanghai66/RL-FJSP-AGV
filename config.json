@@ -1,0 +1,493 @@
+{
+  "num_machines": 30,
+  "num_samples": 10,
+  "max_jobs": 20,
+  "num_agvs": 4,
+  "machines": [
+    {
+      "id": 0,
+      "capable_operations": [
+        "OP0-0"
+      ]
+    },
+    {
+      "id": 1,
+      "capable_operations": [
+        "OP1-1"
+      ]
+    },
+    {
+      "id": 2,
+      "capable_operations": [
+        "OP1-2"
+      ]
+    },
+    {
+      "id": 3,
+      "capable_operations": [
+        "OP2-1"
+      ]
+    },
+    {
+      "id": 4,
+      "capable_operations": [
+        "OP2-2"
+      ]
+    },
+    {
+      "id": 5,
+      "capable_operations": [
+        "OP2-3"
+      ]
+    },
+    {
+      "id": 6,
+      "capable_operations": [
+        "OP3-1"
+      ]
+    },
+    {
+      "id": 7,
+      "capable_operations": [
+        "OP3-2"
+      ]
+    },
+    {
+      "id": 8,
+      "capable_operations": [
+        "OP3-3"
+      ]
+    },
+    {
+      "id": 9,
+      "capable_operations": [
+        "OP3-3"
+      ]
+    },
+    {
+      "id": 10,
+      "capable_operations": [
+        "OP3-4"
+      ]
+    },
+    {
+      "id": 11,
+      "capable_operations": [
+        "OP3-4"
+      ]
+    },
+    {
+      "id": 12,
+      "capable_operations": [
+        "OP4-1"
+      ]
+    },
+    {
+      "id": 13,
+      "capable_operations": [
+        "OP4-1"
+      ]
+    },
+    {
+      "id": 14,
+      "capable_operations": [
+        "OP4-2"
+      ]
+    },
+    {
+      "id": 15,
+      "capable_operations": [
+        "OP4-2"
+      ]
+    },
+    {
+      "id": 16,
+      "capable_operations": [
+        "OP4-3"
+      ]
+    },
+    {
+      "id": 17,
+      "capable_operations": [
+        "OP4-4"
+      ]
+    },
+    {
+      "id": 18,
+      "capable_operations": [
+        "OP4-5"
+      ]
+    },
+    {
+      "id": 19,
+      "capable_operations": [
+        "OP4-5"
+      ]
+    },
+    {
+      "id": 20,
+      "capable_operations": [
+        "OP4-6"
+      ]
+    },
+    {
+      "id": 21,
+      "capable_operations": [
+        "OP4-6"
+      ]
+    },
+    {
+      "id": 22,
+      "capable_operations": [
+        "OP5-1"
+      ]
+    },
+    {
+      "id": 23,
+      "capable_operations": [
+        "OP5-1"
+      ]
+    },
+    {
+      "id": 24,
+      "capable_operations": [
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 25,
+      "capable_operations": [
+        "OP6-2"
+      ]
+    },
+    {
+      "id": 26,
+      "capable_operations": [
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 27,
+      "capable_operations": [
+        "OP6-2"
+      ]
+    },
+    {
+      "id": 28,
+      "capable_operations": [
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 29,
+      "capable_operations": [
+        "OP6-2"
+      ]
+    }
+  ],
+  "operation_time_table": {
+    "OP0-0": 0.36,
+    "OP1-1": 7.42,
+    "OP1-2": 7.5,
+    "OP2-1": 2,
+    "OP2-2": 2,
+    "OP2-3": 2,
+    "OP3-1": 4.2,
+    "OP3-2": 4.2,
+    "OP3-3": 4.07,
+    "OP3-4": 4.07,
+    "OP4-1": 3.91,
+    "OP4-2": 3.91,
+    "OP4-3": 4.27,
+    "OP4-4": 4.27,
+    "OP4-5": 4.27,
+    "OP4-6": 4.27,
+    "OP5-1": 7,
+    "OP6-1": 7,
+    "OP6-2": 3.2
+  },
+  "samples": [
+    {
+      "id": 0,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-3",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 1,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-1",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 2,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-1",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 3,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-1",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 4,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        "OP3-4",
+        "OP4-4",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 5,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        "OP3-4",
+        "OP4-3",
+        "OP4-4",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 6,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        "OP3-4",
+        "OP4-3",
+        "OP4-4",
+        "OP4-6",
+        "OP6-1"
+      ]
+    },
+    {
+      "id": 7,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-3",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6"
+      ]
+    },
+    {
+      "id": 8,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        {
+          "type": "OP2-3",
+          "position": 1
+        },
+        {
+          "type": "OP3-4",
+          "position": 2
+        },
+        "OP4-3",
+        "OP4-5",
+        "OP4-6"
+      ]
+    },
+    {
+      "id": 9,
+      "operations": [
+        {
+          "type": "OP0-0",
+          "position": 0
+        },
+        "OP3-4",
+        "OP4-4",
+        "OP4-5",
+        "OP4-6",
+        "OP6-1"
+      ]
+    }
+  ],
+  "time_horizon": 1000.0,
+  "time_step": 0.01,
+  "learning_rate": 0.01,
+  "gamma": 0.95,
+  "epsilon": 1.0,
+  "epsilon_min": 0.1,
+  "epsilon_decay": 0.995,
+  "memory_size": 10000,
+  "batch_size": 128,
+  "target_update": 100,
+  "use_prioritized_replay": false,
+  "enable_visualization": true,
+  "events_file": null,
+  "training_scenarios": [
+    {
+      "config": "test_data/cfg_0.json",
+      "events": "test_data/evs_0.json"
+    },
+    {
+      "config": "test_data/cfg_1.json",
+      "events": "test_data/evs_1.json"
+    },
+    {
+      "config": "test_data/cfg_10.json",
+      "events": "test_data/evs_10.json"
+    },
+    {
+      "config": "test_data/cfg_11.json",
+      "events": "test_data/evs_11.json"
+    },
+    {
+      "config": "test_data/cfg_12.json",
+      "events": "test_data/evs_12.json"
+    },
+    {
+      "config": "test_data/cfg_13.json",
+      "events": "test_data/evs_13.json"
+    },
+    {
+      "config": "test_data/cfg_14.json",
+      "events": "test_data/evs_14.json"
+    },
+    {
+      "config": "test_data/cfg_15.json",
+      "events": "test_data/evs_15.json"
+    },
+    {
+      "config": "test_data/cfg_16.json",
+      "events": "test_data/evs_16.json"
+    },
+    {
+      "config": "test_data/cfg_17.json",
+      "events": "test_data/evs_17.json"
+    },
+    {
+      "config": "test_data/cfg_18.json",
+      "events": "test_data/evs_18.json"
+    },
+    {
+      "config": "test_data/cfg_19.json",
+      "events": "test_data/evs_19.json"
+    },
+    {
+      "config": "test_data/cfg_2.json",
+      "events": "test_data/evs_2.json"
+    },
+    {
+      "config": "test_data/cfg_3.json",
+      "events": "test_data/evs_3.json"
+    },
+    {
+      "config": "test_data/cfg_4.json",
+      "events": "test_data/evs_4.json"
+    },
+    {
+      "config": "test_data/cfg_5.json",
+      "events": "test_data/evs_5.json"
+    },
+    {
+      "config": "test_data/cfg_6.json",
+      "events": "test_data/evs_6.json"
+    },
+    {
+      "config": "test_data/cfg_7.json",
+      "events": "test_data/evs_7.json"
+    },
+    {
+      "config": "test_data/cfg_8.json",
+      "events": "test_data/evs_8.json"
+    },
+    {
+      "config": "test_data/cfg_9.json",
+      "events": "test_data/evs_9.json"
+    }
+  ],
+  "use_file_events": true,
+  "debug_mode": false,
+  "enable_interactive_events": true,
+  "multi_agent": {
+    "max_task_features": 5,
+    "pool_meta_size": 2
+  }
+}
